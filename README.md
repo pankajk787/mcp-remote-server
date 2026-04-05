@@ -1,4 +1,4 @@
-# Students MCP Server
+# Remote MCP Server Example
 
 A **Remote MCP server** (HTTP + SSE transport) that exposes dummy student data as tools for Claude Desktop.
 
